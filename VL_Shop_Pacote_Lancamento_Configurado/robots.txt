@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Adicione o sitemap.xml depois de publicar em seu domínio.
